@@ -341,11 +341,7 @@ const handlePlaceOrder = (event) => {
 
             </div>
 
-            <div className="image-caption">
-              <span>01 / THE COFFEE EXPERIENCE</span>
-            </div>
-
-          </div>
+             </div>
 
          
         </section>
